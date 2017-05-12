@@ -5,6 +5,7 @@
 * Bundling react applications
 * React philosophies - DOM, encapsulation, rendering, element references
 * Optimizing in Lifecycles
+* Understanding JSX
 * Data management in React
 * Architecting react apps
 * Making data driven decisions in react
